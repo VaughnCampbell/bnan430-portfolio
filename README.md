@@ -2,7 +2,7 @@
 
 Which subcategory should Southwest Office Solutions put on a profit recovery plan?
 
-[Profitability Analysis] (https://public.tableau.com/app/profile/vaughn.campbell/viz/E-CommerceProfitabilityAnalysis_17966668115570/Explanatory)
+[Profitability Analysis](https://public.tableau.com/app/profile/vaughn.campbell/viz/E-CommerceProfitabilityAnalysis_17966668115570/Explanatory)
 
 
 If I were to do this project again, I would try to create an even more complex calculated field, because I learned that it really is not too hard. It was just intimidating at first. 
