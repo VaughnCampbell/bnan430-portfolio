@@ -49,7 +49,8 @@ If I were to redo this project, I would figure out a way to incorporate a visual
 
 Card Growth Analysis
 Where should Bear Down Bank send the pilot mailing of the Wildcat Rewards Card to reach the most customers who qualify under Credit Risk’s guardrails?
-https://public.tableau.com/views/CardGrowth/ExploratoryDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+[Card Growth Analysis](https://public.tableau.com/app/profile/vaughn.campbell/viz/CardGrowthAnalysis_17966663849310/ExploratoryDashboard#1)
+
 If I were to redo this project, I would probably find a way to combine all the states in the left side of the explanatory dashboard in to one circle to more easily compare against the value for Texas. 
 
 **Nov 2, 2026 · Data Storytelling with Adobe Express**
