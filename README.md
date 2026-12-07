@@ -14,7 +14,7 @@ If I were to do this project again, I would try to create an even more complex c
 2. Account Profitability and Service Tiers
 What should be changed to address low/negative profits in regards to service tiers and discount percentages?
 
-[Profitability and Tiers]([https://public.tableau.com/views/SecondFlex/AccountPortfolioDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+[Profitability and Tiers](https://public.tableau.com/app/profile/vaughn.campbell/viz/AccountProfitabilityandServiceTiers_17966666622980/AccountPortfolioDashboard)
 
 If I were to do this project again I would figure out how to get my axis label to show up when the axis is comprised of text strings and not numerical values. 
 
