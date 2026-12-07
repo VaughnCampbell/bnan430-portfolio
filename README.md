@@ -37,7 +37,7 @@ Gap -
 One thing I haven’t done is create without guidance in Power BI. I believe if given this role, I will have the time and resources to learn my way around the platform on my own. 
 
 
-Replacing Non Tap-To-Pay Credit/Debit cards
+3. Replacing Non Tap-To-Pay Credit/Debit cards
 
 Which non-contactless cards should be included in the one early-replacement batch this quarter, how many are there, and what will it cost?
 
