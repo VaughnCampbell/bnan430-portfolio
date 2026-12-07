@@ -48,6 +48,7 @@ If I were to redo this project, I would figure out a way to incorporate a visual
 
 
 Card Growth Analysis
+
 Where should Bear Down Bank send the pilot mailing of the Wildcat Rewards Card to reach the most customers who qualify under Credit Risk’s guardrails?
 [Card Growth Analysis](https://public.tableau.com/app/profile/vaughn.campbell/viz/CardGrowthAnalysis_17966663849310/ExploratoryDashboard#1)
 
