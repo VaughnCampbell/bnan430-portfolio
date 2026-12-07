@@ -1,4 +1,4 @@
-1. Initial E-Commerce Profitability Analysis
+1. INITIAL E-COMMERCE PROFITABILITY ANALYSIS
 
 Which subcategory should Southwest Office Solutions put on a profit recovery plan?
 
@@ -10,7 +10,7 @@ If I were to do this project again, I would try to create an even more complex c
 
 
 
-Account Profitability and Service Tiers
+2. Account Profitability and Service Tiers
 What should be changed to address low/negative profits in regards to service tiers and discount percentages?
 https://public.tableau.com/views/SecondFlex/AccountPortfolioDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
 If I were to do this project again I would figure out how to get my axis label to show up when the axis is comprised of text strings and not numerical values. 
