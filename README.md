@@ -1,4 +1,4 @@
-###ABOUT ME
+### ABOUT ME
 
 **Name: Vaughn Campbell**
 
@@ -39,7 +39,9 @@ Southwest Office Solutions - Adobe Pitch [Pitch deck (PDF)](https://github.com/V
 
 IMDb - Tableau [Brand Standard Application](https://public.tableau.com/app/profile/vaughn.campbell/viz/DataPlusMovies2000-2023_17954568911680/DataMoviesIMDBDashboard)
 
+### TRAINING AND CREDENTIALS
 
+Power BI
 
 ### COURSE LOG
 
