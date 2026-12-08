@@ -7,11 +7,26 @@ I am studying business analytics and real estate development at the University o
 [LinkedIn](www.linkedin.com/in/vaughnbcampbell)
 
 ### FEATURED WORK
-**Put the Tables subcategory on a margin recovery plan**
+**Put the Tables subcategory on a margin recovery plan.**
 **Client:** Southwest Office Solutions · **For:** Anita Reyes, VP of Merchandising · **Decision:** Which subcatogory to put on the margin recovery plan
 **Recommendation:** Put Tables, the most unprofitable subcategory, on the margin recovery plan
 **Built with:** Tableau (relationships, parameters, navigation buttons), Excel
 [View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/vaughn.campbell/viz/E-CommerceProfitabilityAnalysis_17966668115570/Exploratory)
+
+
+**Replace the 440 cards that expire in more than 6 months.**
+**Client:** Bear Down Bank · **For:** Renee Castillo, Director of Card Operations · **Decision:** Which category of non-contactless cards to replace?
+**Recommendation:** Only replace cards that will expire in more than 6 months, because other cards will be replaced soon anyways. 
+**Built with:** Tableau (relationships, parameters, navigation buttons), Excel
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/vaughn.campbell/viz/CardPortfolioReview_17966665272450/ExploratoryDashboard)
+
+
+**Run the Card Pilot with Texas Customers**
+**Client:** Bear Down Bank · **For:** Jordan Ellis, VP of Card Growth · **Decision:** Which category of customers should pilot-test a new credit card?
+**Recommendation:** Pilot in Texas, because it has the largest pool of eligible customers among states with low card penetration.
+**Built with:** Tableau (relationships, parameters, navigation buttons), Excel
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/vaughn.campbell/viz/CardGrowthAnalysis_17966663849310/ExploratoryDashboard)
+
 
 
 
