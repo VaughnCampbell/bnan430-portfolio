@@ -1,3 +1,6 @@
+
+**COURSE LOG**
+
 1. INITIAL E-COMMERCE PROFITABILITY ANALYSIS
 
 Which subcategory should Southwest Office Solutions put on a profit recovery plan?
