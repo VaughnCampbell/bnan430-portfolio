@@ -7,13 +7,11 @@ I am studying business analytics and real estate development at the University o
 [LinkedIn](www.linkedin.com/in/vaughnbcampbell)
 
 **FEATURED WORK**
-### Add temporary call-center staff for Q4: 1,661 cards expire in six months
-**Client:** Bear Down Bank · **For:** Contact Center Manager · **Decision:** whether to add
-temporary staff for the card-reissue wave
-**Recommendation:** Bring in temporary staff for Q4 2026 and Q1 2027, when 1,661 cards
-expire against a usual 232 to 407 a quarter.
+### Put the Tables subcategory on a margin recovery plan
+**Client:** Southwest Office Solutions · **For:** Anita Reyes, VP of Merchandising · **Decision:** Which subcatogory to put on the margin recovery plan
+**Recommendation:** Put Tables, the most unprofitable subcategory, on the margin recovery plan
 **Built with:** Tableau (relationships, parameters, navigation buttons), Excel
-[View the interactive dashboard on Tableau Public](paste your Tableau Public link)
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/vaughn.campbell/viz/E-CommerceProfitabilityAnalysis_17966668115570/Exploratory)
 
 
 
