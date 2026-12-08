@@ -1,3 +1,10 @@
+**Name: Vaughn Campbell**
+
+I am studying business analytics and real estate development at the University of Arizona
+
+**I am looking for an entry level analyst role anywhere in the business realm**
+
+
 
 **COURSE LOG**
 
