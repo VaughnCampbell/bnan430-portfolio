@@ -34,15 +34,26 @@ Where should Bear Down Bank send the pilot mailing of the Wildcat Rewards Card t
 If I were to redo this project, I would probably find a way to combine all the states in the left side of the explanatory dashboard in to one circle to more easily compare against the value for Texas. 
 
 
-BNAN 430 - Introduction to Power BI. Completed: 9/28/26. [PowerBI Certification](https://public.tableau.com/views/PowerBI_17906554020340/PowerBIStory?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+5. BNAN 430 - INTRODUCTION TO POWER BI
+6. 
+7. Completed: 9/28/26.
+8.
+9. [PowerBI Certification](https://public.tableau.com/views/PowerBI_17906554020340/PowerBIStory?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 
-BNAN 430 - Introduction to DAX in Power BI. Completed 10/5/26 [PowerBI Certification](https://public.tableau.com/views/PowerBI_17906554020340/PowerBIStory?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+BNAN 430 - INTRODUCTION TO DAX IN POWER BI
+
+Completed 10/5/26 
+
+[PowerBI Certification](https://public.tableau.com/views/PowerBI_17906554020340/PowerBIStory?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 
 In past assignments, I calculated year-over-year Profit Growth (%). I subtracted year one profit from year two profit then divided by year 1 profit. In Power BI I would do a quick measure in order to highlight the most recent value for this calculation, which matters the most because it is current. The number is easily accessible in the Power BI dashboard making it quicker to access than if it was in a workbook.
 
-BNAN 430 - Data Visualization in Power BI. Completed 10/12/26
+BNAN 430 - DATA VISUALIZATION IN POWER BI
+
+Completed 10/12/26
+
 [PowerBI Certification](https://public.tableau.com/views/PowerBI_17906554020340/PowerBIStory?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 Conditional Formatting - 
