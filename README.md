@@ -6,8 +6,9 @@ I am studying business analytics and real estate development at the University o
 
 [LinkedIn](www.linkedin.com/in/vaughnbcampbell)
 
-**FEATURED WORK**
-### Put the Tables subcategory on a margin recovery plan
+### FEATURED WORK
+**Put the Tables subcategory on a margin recovery plan**
+
 **Client:** Southwest Office Solutions · **For:** Anita Reyes, VP of Merchandising · **Decision:** Which subcatogory to put on the margin recovery plan
 **Recommendation:** Put Tables, the most unprofitable subcategory, on the margin recovery plan
 **Built with:** Tableau (relationships, parameters, navigation buttons), Excel
