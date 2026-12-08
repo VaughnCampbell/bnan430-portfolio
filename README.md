@@ -48,7 +48,9 @@ IMDb - Tableau [Brand Standard Application](https://public.tableau.com/app/profi
 [Data Visualization in Power BI](https://github.com/VaughnCampbell/bnan430-portfolio/blob/main/Certifications/PowerBI3.pdf)
 
 
+### HOW I USE AI
 
+I usually use AI to help with syntax for calculated fields in Tableau and DAX formulas in POWER BI. It can also be a great tool to check my work before submitting. 
 
 
 ### COURSE LOG
