@@ -36,14 +36,14 @@ If I were to redo this project, I would probably find a way to combine all the s
 
 5. BNAN 430 - INTRODUCTION TO POWER BI
    
-Completed: 9/28/26.
+Completed: September 28, 2026
   
 [PowerBI Certification](https://public.tableau.com/views/PowerBI_17906554020340/PowerBIStory?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 
 6. BNAN 430 - INTRODUCTION TO DAX IN POWER BI
 
-Completed 10/5/26 
+Completed October 5, 2026
 
 [PowerBI Certification](https://public.tableau.com/views/PowerBI_17906554020340/PowerBIStory?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
@@ -52,7 +52,7 @@ In past assignments, I calculated year-over-year Profit Growth (%). I subtracted
 
 7. BNAN 430 - DATA VISUALIZATION IN POWER BI
 
-Completed 10/12/26
+Completed October 12, 2026
 
 [PowerBI Certification](https://public.tableau.com/views/PowerBI_17906554020340/PowerBIStory?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
@@ -69,9 +69,9 @@ Gap -
 One thing I haven’t done is create without guidance in Power BI. I believe if given this role, I will have the time and resources to learn my way around the platform on my own. 
 
 
-8.  Data Storytelling with Adobe Express
+8.  DATA STORYTELLING WITH ADOBE EXPRESS
 
-Nov 2, 2026
+November 2, 2026
 
 Work sample for Anita Reyes of Southwest Office Solutions: Stop Offering Discounts on Tables
 
@@ -85,7 +85,10 @@ OpenAI. (2026). ChatGPT [GPT-6]. https://chatgpt.com/share/6aebb306-e61c-83e8-90
 
 Training completed: Nov 2, 2026
 
-** November 16, 2026 · Product Pitch with Generative AI in Adobe Express **
+
+9. PRODUCT PITCH WITH GENERATIVE AI IN ADOBE EXPRESS
+
+November 16, 2026
 
 Pitch to Anita Reyes, VP of Merchandising: Approve a one year trial to only discount tables between 0 and 20 percent. 
 
@@ -100,8 +103,9 @@ AI use: Brainstorming with Claude, nothing generated onto deck.
 Training completed: November 16, 2026
 
 
-
-** November 23, 2026 · Brand Standard Application in Tableau **
+10. BRAND STANDARD APPLICATION IN TABLEAU
+ 
+November 23, 2026 
 
 Rebranded a public IMDb movie dashboard, then built a brief for Dana Ruiz, VP of
 Advertising Sales: which two or three genres should lead next year’s ad pitch?
@@ -109,5 +113,5 @@ Advertising Sales: which two or three genres should lead next year’s ad pitch?
 ](https://public.tableau.com/app/profile/vaughn.campbell/viz/DataPlusMovies2000-2023_17954568911680/DataMoviesIMDBDashboard?publish=yes)
 One thing I’d change: I would have tried duplicating each dashboard before copying and pasting each element on the bottom (trademark, navigation, logo). I would have saved some time. 
 
-AI use: I used ChatGPt to write my calculated fields for my Explanatory dashboard.
+AI use: I used ChatGPT to write my calculated fields for my Explanatory dashboard.
 November 23, 2026
