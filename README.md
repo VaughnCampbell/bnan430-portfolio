@@ -39,7 +39,7 @@ Southwest Office Solutions - Adobe Pitch [Pitch deck (PDF)](https://github.com/V
 
 
 
-**COURSE LOG**
+### COURSE LOG
 
 1. INITIAL E-COMMERCE PROFITABILITY ANALYSIS
 
