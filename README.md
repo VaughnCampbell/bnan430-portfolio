@@ -80,6 +80,7 @@ Work sample for Anita Reyes of Southwest Office Solutions: Stop Offering Discoun
 Design choice: I used a KPI gauge to show that Tables were among the highest subcategories in terms of discount percentage. I didn't want to use a graph that showed all subcategories because of the space constraint. I used a Donut Chart to highlight how big the issue of unprofitable tables is comparatively to the other unprofitable sections. I removed the scatterplot because it is not scalable and would have been extremely difficult to understand on a small one pager graphic. 
 
 ChatGPT used to generate logo and brand:
+
 OpenAI. (2026). ChatGPT GPT-6. https://chatgpt.com/share/6aebb2b6-4de0-83e8-bb44-54eb35175a50
 
 OpenAI. (2026). ChatGPT GPT-6. https://chatgpt.com/share/6aebb306-e61c-83e8-9052-3b16d8805b41
@@ -110,7 +111,7 @@ November 23, 2026
 
 Rebranded a public IMDb movie dashboard, then built a brief for Dana Ruiz, VP of
 Advertising Sales: which two or three genres should lead next year’s ad pitch?
-[Tableau workbook]([https://public.tableau.com/app/profile/...]([https://public.tableau.com:9443/views/DataPlusMovies2000-2023_17954568911680/DataMoviesIMDBDashboard?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+[Tableau workbook]([https://public.tableau.com:9443/views/DataPlusMovies2000-2023_17954568911680/DataMoviesIMDBDashboard?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 ](https://public.tableau.com/app/profile/vaughn.campbell/viz/DataPlusMovies2000-2023_17954568911680/DataMoviesIMDBDashboard?publish=yes)
 One thing I’d change: I would have tried duplicating each dashboard before copying and pasting each element on the bottom (trademark, navigation, logo). I would have saved some time. 
 
