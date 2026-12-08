@@ -1,1 +1,1 @@
-
+[Anthropic Certification](https://github.com/VaughnCampbell/bnan430-portfolio/blob/main/AI/Anthropic%20Certification.pdf) This certification taught me some of the basics of AI fluency, including the 4 D's: Delegation, Description, Discernment, and Diligence. By keeping these in mind, I make sure that my AI use is accurate and ethical. 
