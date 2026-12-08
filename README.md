@@ -35,13 +35,13 @@ If I were to redo this project, I would probably find a way to combine all the s
 
 
 5. BNAN 430 - INTRODUCTION TO POWER BI
-6. 
-7. Completed: 9/28/26.
-8.
-9. [PowerBI Certification](https://public.tableau.com/views/PowerBI_17906554020340/PowerBIStory?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+   
+Completed: 9/28/26.
+  
+[PowerBI Certification](https://public.tableau.com/views/PowerBI_17906554020340/PowerBIStory?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 
-BNAN 430 - INTRODUCTION TO DAX IN POWER BI
+6. BNAN 430 - INTRODUCTION TO DAX IN POWER BI
 
 Completed 10/5/26 
 
@@ -50,7 +50,7 @@ Completed 10/5/26
 
 In past assignments, I calculated year-over-year Profit Growth (%). I subtracted year one profit from year two profit then divided by year 1 profit. In Power BI I would do a quick measure in order to highlight the most recent value for this calculation, which matters the most because it is current. The number is easily accessible in the Power BI dashboard making it quicker to access than if it was in a workbook.
 
-BNAN 430 - DATA VISUALIZATION IN POWER BI
+7. BNAN 430 - DATA VISUALIZATION IN POWER BI
 
 Completed 10/12/26
 
@@ -69,7 +69,9 @@ Gap -
 One thing I haven’t done is create without guidance in Power BI. I believe if given this role, I will have the time and resources to learn my way around the platform on my own. 
 
 
-**Nov 2, 2026 · Data Storytelling with Adobe Express**
+8.  Data Storytelling with Adobe Express
+
+Nov 2, 2026
 
 Work sample for Anita Reyes of Southwest Office Solutions: Stop Offering Discounts on Tables
 
