@@ -1,4 +1,4 @@
-**Nov 2, 2026 · Data Storytelling with Adobe Express**
+**November 2, 2026 · Data Storytelling with Adobe Express**
 
 Work sample for Anita Reyes of Southwest Office Solutions: Stop Offering Discounts on Tables
 
@@ -12,7 +12,7 @@ OpenAI. (2026). ChatGPT [GPT-6]. https://chatgpt.com/share/6aebb306-e61c-83e8-90
 
 Training completed: Nov 2, 2026
 
-** November 16, 2026 · Product Pitch with Generative AI in Adobe Express **
+**November 16, 2026 · Product Pitch with Generative AI in Adobe Express**
 
 Pitch to Anita Reyes, VP of Merchandising: Approve a one year trial to only discount tables between 0 and 20 percent. 
 
