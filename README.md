@@ -1,9 +1,10 @@
 **Name: Vaughn Campbell**
 
-I am studying business analytics and real estate development at the University of Arizona
+I am studying business analytics and real estate development at the University of Arizona. I am looking for an entry level analyst role anywhere in the business realm. 
 
-**I am looking for an entry level analyst role anywhere in the business realm**
+[Tableau Portfolio](https://public.tableau.com/app/profile/vaughn.campbell/vizzes)
 
+[LinkedIn](www.linkedin.com/in/vaughnbcampbell)
 
 
 **COURSE LOG**
