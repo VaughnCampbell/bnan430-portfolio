@@ -41,7 +41,11 @@ IMDb - Tableau [Brand Standard Application](https://public.tableau.com/app/profi
 
 ### TRAINING AND CREDENTIALS
 
-Power BI
+[Introduction to Power BI](https://github.com/VaughnCampbell/bnan430-portfolio/blob/main/Certifications/PowerBI1.pdf)
+
+
+
+
 
 ### COURSE LOG
 
