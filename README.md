@@ -43,6 +43,10 @@ IMDb - Tableau [Brand Standard Application](https://public.tableau.com/app/profi
 
 [Introduction to Power BI](https://github.com/VaughnCampbell/bnan430-portfolio/blob/main/Certifications/PowerBI1.pdf)
 
+[Introduction to DAX in Power BI](https://github.com/VaughnCampbell/bnan430-portfolio/blob/main/Certifications/PowerBI2.pdf)
+
+[Data Visualization in Power BI](https://github.com/VaughnCampbell/bnan430-portfolio/blob/main/Certifications/PowerBI3.pdf)
+
 
 
 
