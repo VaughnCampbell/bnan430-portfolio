@@ -52,6 +52,7 @@ IMDb - Tableau [Brand Standard Application](https://public.tableau.com/app/profi
 
 I usually use AI to help with syntax for calculated fields in Tableau and DAX formulas in POWER BI. It can also be a great tool to check my work before submitting. 
 
+[AI Certifications](https://github.com/VaughnCampbell/bnan430-portfolio/tree/main/AI)
 
 ### COURSE LOG
 
