@@ -31,9 +31,9 @@ I am studying business analytics and real estate development at the University o
 
 ### MORE WORK
 
-[Profitability and Tiers](https://public.tableau.com/app/profile/vaughn.campbell/viz/AccountProfitabilityandServiceTiers_17966666622980/AccountPortfolioDashboard)
+Southwest Office Solutions - Tableau [Profitability and Tiers](https://public.tableau.com/app/profile/vaughn.campbell/viz/AccountProfitabilityandServiceTiers_17966666622980/AccountPortfolioDashboard)
 
-[Work sample (PDF)](https://github.com/VaughnCampbell/bnan430-portfolio/blob/main/adobe/campbell-data-storytelling.pdf) · [Adobe Express](https://express.adobe.com/publishedV2/urn:aaid:sc:VA6C2:1f58705a-b9b8-5b9e-9b2d-8ee3c9ca6fe3?promoid=Y69SGM5H&sdid=C4SZ2FYJ&mv=other)
+Southwest Office Solutions - Adobe [Work sample (PDF)](https://github.com/VaughnCampbell/bnan430-portfolio/blob/main/adobe/campbell-data-storytelling.pdf) · [Adobe Express](https://express.adobe.com/publishedV2/urn:aaid:sc:VA6C2:1f58705a-b9b8-5b9e-9b2d-8ee3c9ca6fe3?promoid=Y69SGM5H&sdid=C4SZ2FYJ&mv=other)
 
 
 
