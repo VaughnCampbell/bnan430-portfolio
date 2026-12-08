@@ -18,6 +18,23 @@ What should be changed to address low/negative profits in regards to service tie
 
 If I were to do this project again I would figure out how to get my axis label to show up when the axis is comprised of text strings and not numerical values. 
 
+3. Replacing Non Tap-To-Pay Credit/Debit cards
+
+Which non-contactless cards should be included in the one early-replacement batch this quarter, how many are there, and what will it cost?
+
+[Card Portfolio Review](https://public.tableau.com/app/profile/vaughn.campbell/viz/CardPortfolioReview_17966665272450/ExploratoryDashboard#1)
+
+If I were to redo this project, I would figure out a way to incorporate a visual to highlight the difference between the two bars (cost of replacing all non-contactless cards, cost of replacing the non-contactless cards that expire in more than 6 months) in my explanatory bar chart. I tried using a reference band but it didn't turn out the way I was hoping. 
+
+
+
+4. Card Growth Analysis
+
+Where should Bear Down Bank send the pilot mailing of the Wildcat Rewards Card to reach the most customers who qualify under Credit Risk’s guardrails?
+[Card Growth Analysis](https://public.tableau.com/app/profile/vaughn.campbell/viz/CardGrowthAnalysis_17966663849310/ExploratoryDashboard#1)
+
+If I were to redo this project, I would probably find a way to combine all the states in the left side of the explanatory dashboard in to one circle to more easily compare against the value for Texas. 
+
 
 BNAN 430 - Introduction to Power BI. Completed: 9/28/26. [PowerBI Certification](https://public.tableau.com/views/PowerBI_17906554020340/PowerBIStory?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
@@ -42,23 +59,6 @@ In this new role, I would perform most of my work in Excel. This would include c
 Gap - 
 One thing I haven’t done is create without guidance in Power BI. I believe if given this role, I will have the time and resources to learn my way around the platform on my own. 
 
-
-3. Replacing Non Tap-To-Pay Credit/Debit cards
-
-Which non-contactless cards should be included in the one early-replacement batch this quarter, how many are there, and what will it cost?
-
-[Card Portfolio Review](https://public.tableau.com/app/profile/vaughn.campbell/viz/CardPortfolioReview_17966665272450/ExploratoryDashboard#1)
-
-If I were to redo this project, I would figure out a way to incorporate a visual to highlight the difference between the two bars (cost of replacing all non-contactless cards, cost of replacing the non-contactless cards that expire in more than 6 months) in my explanatory bar chart. I tried using a reference band but it didn't turn out the way I was hoping. 
-
-
-
-4. Card Growth Analysis
-
-Where should Bear Down Bank send the pilot mailing of the Wildcat Rewards Card to reach the most customers who qualify under Credit Risk’s guardrails?
-[Card Growth Analysis](https://public.tableau.com/app/profile/vaughn.campbell/viz/CardGrowthAnalysis_17966663849310/ExploratoryDashboard#1)
-
-If I were to redo this project, I would probably find a way to combine all the states in the left side of the explanatory dashboard in to one circle to more easily compare against the value for Texas. 
 
 **Nov 2, 2026 · Data Storytelling with Adobe Express**
 
