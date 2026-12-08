@@ -8,17 +8,15 @@ Which subcategory should Southwest Office Solutions put on a profit recovery pla
 If I were to do this project again, I would try to create an even more complex calculated field, because I learned that it really is not too hard. It was just intimidating at first. 
 
 
+2. ACCOUNT PROFITABILITY AND SERVICE TIERS
 
-
-
-2. Account Profitability and Service Tiers
 What should be changed to address low/negative profits in regards to service tiers and discount percentages?
 
 [Profitability and Tiers](https://public.tableau.com/app/profile/vaughn.campbell/viz/AccountProfitabilityandServiceTiers_17966666622980/AccountPortfolioDashboard)
 
 If I were to do this project again I would figure out how to get my axis label to show up when the axis is comprised of text strings and not numerical values. 
 
-3. Replacing Non Tap-To-Pay Credit/Debit cards
+3. REPLACING NON TAP=TO-PAY CREDIT/DEBIT CARDS
 
 Which non-contactless cards should be included in the one early-replacement batch this quarter, how many are there, and what will it cost?
 
@@ -28,7 +26,7 @@ If I were to redo this project, I would figure out a way to incorporate a visual
 
 
 
-4. Card Growth Analysis
+4. CARD GROWTH ANALYSIS
 
 Where should Bear Down Bank send the pilot mailing of the Wildcat Rewards Card to reach the most customers who qualify under Credit Risk’s guardrails?
 [Card Growth Analysis](https://public.tableau.com/app/profile/vaughn.campbell/viz/CardGrowthAnalysis_17966663849310/ExploratoryDashboard#1)
